@@ -1,0 +1,26 @@
+{
+  "name": "jiramcp-core",
+  "version": "1.0.0",
+  "description": "Shared JIRA API client and utilities for MCP servers",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "jira",
+    "mcp",
+    "model-context-protocol",
+    "api-client"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
